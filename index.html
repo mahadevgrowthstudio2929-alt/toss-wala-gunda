@@ -1,0 +1,466 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#08090d">
+
+<title>INDEX FINAL | Cricket Analysis</title>
+<meta name="description" content="INDEX FINAL — cricket toss and match analysis community.">
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}
+(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init','1592676362470041');
+fbq('track','PageView');
+
+function joinNow(){
+if(typeof fbq==='function') fbq('track','Subscribe');
+setTimeout(function(){
+window.location.href='https://t.me/+j0vRtfzfqIQ0N2I1';
+},250);
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html,body{
+width:100%;
+height:100%;
+overflow:hidden;
+}
+
+body{
+min-height:100svh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:12px;
+background:#08090d;
+color:#fff;
+font-family:'Inter',sans-serif;
+
+background-image:
+radial-gradient(ellipse at 50% 0%,rgba(255,92,34,.22),transparent 48%),
+radial-gradient(ellipse at 100% 100%,rgba(255,174,46,.10),transparent 42%);
+}
+
+body:before{
+content:"";
+position:fixed;
+inset:0;
+pointer-events:none;
+opacity:.17;
+background:linear-gradient(135deg,transparent 48%,rgba(255,255,255,.08) 49%,transparent 50%);
+background-size:9px 9px;
+mask-image:linear-gradient(to bottom,black,transparent 75%);
+}
+
+.card{
+position:relative;
+width:min(100%,390px);
+padding:19px 19px 14px;
+border-radius:25px;
+border:1px solid rgba(255,137,57,.42);
+
+background:linear-gradient(
+155deg,
+rgba(29,30,36,.97),
+rgba(10,11,15,.98) 65%
+);
+
+box-shadow:
+0 18px 60px rgba(0,0,0,.65),
+0 0 32px rgba(255,91,35,.13);
+
+overflow:hidden;
+isolation:isolate;
+}
+
+.card:before{
+content:"";
+position:absolute;
+z-index:-1;
+inset:-2px;
+
+background:linear-gradient(
+115deg,
+transparent 20%,
+rgba(255,132,51,.16),
+transparent 62%
+);
+
+animation:sheen 5s ease-in-out infinite;
+}
+
+@keyframes sheen{
+0%,100%{transform:translateX(-45%)}
+50%{transform:translateX(45%)}
+}
+
+.topline{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:7px;
+margin-bottom:5px;
+color:#ffb36a;
+font-size:9px;
+font-weight:800;
+letter-spacing:2.3px;
+text-transform:uppercase;
+}
+
+.live-dot{
+width:6px;
+height:6px;
+border-radius:50%;
+background:#ff623c;
+box-shadow:0 0 10px #ff623c;
+animation:blink 1s infinite;
+}
+
+@keyframes blink{
+50%{
+opacity:.25;
+transform:scale(.75);
+}
+}
+
+h1{
+font-family:'Barlow Condensed',sans-serif;
+font-size:clamp(43px,13vw,58px);
+line-height:.91;
+font-weight:900;
+letter-spacing:1px;
+text-align:center;
+text-transform:uppercase;
+
+background:linear-gradient(
+180deg,
+#fff4df 5%,
+#ffb34f 48%,
+#f45b2c 100%
+);
+
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+
+filter:drop-shadow(0 3px 14px rgba(255,105,40,.22));
+}
+
+.sub{
+margin:7px 0 13px;
+text-align:center;
+color:#c4c5cb;
+font-size:10px;
+letter-spacing:1.15px;
+font-weight:600;
+text-transform:uppercase;
+}
+
+.stats{
+display:grid;
+gap:9px;
+margin:0 0 12px;
+}
+
+.stat{
+padding:9px 11px 8px;
+border:1px solid rgba(255,255,255,.085);
+border-radius:12px;
+
+background:linear-gradient(
+100deg,
+rgba(255,255,255,.065),
+rgba(255,255,255,.018)
+);
+}
+
+.stat-head{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:8px;
+margin-bottom:7px;
+}
+
+.label{
+font-size:10px;
+font-weight:700;
+color:#e5e5e8;
+letter-spacing:.15px;
+}
+
+.value{
+font-size:14px;
+font-weight:900;
+color:#ffb45d;
+text-shadow:0 0 12px rgba(255,140,54,.25);
+}
+
+.track{
+height:6px;
+background:#34343a;
+border-radius:20px;
+overflow:hidden;
+box-shadow:inset 0 1px 3px #000;
+}
+
+.fill{
+height:100%;
+width:0;
+border-radius:20px;
+
+background:linear-gradient(
+90deg,
+#f04c2c,
+#ffb54f
+);
+
+box-shadow:0 0 12px rgba(255,116,51,.65);
+
+animation:loadbar 1.5s cubic-bezier(.2,.8,.2,1) forwards;
+}
+
+.fill.one{--target:98%}
+.fill.two{--target:97%}
+.fill.three{--target:97.85%}
+
+@keyframes loadbar{
+to{width:var(--target)}
+}
+
+.trust{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+margin:3px 0 12px;
+padding:9px 12px;
+
+border:1px solid rgba(255,190,92,.27);
+border-radius:13px;
+
+background:rgba(255,178,76,.07);
+}
+
+.trust-label{
+font-size:9px;
+color:#d8d8dc;
+font-weight:700;
+letter-spacing:.8px;
+text-transform:uppercase;
+}
+
+.trust-score{
+font-size:15px;
+font-weight:900;
+color:#fff;
+}
+
+.stars{
+color:#ffb52e;
+font-size:14px;
+letter-spacing:1px;
+text-shadow:0 0 9px rgba(255,181,46,.35);
+}
+
+.cta{
+position:relative;
+display:block;
+width:100%;
+border:0;
+border-radius:50px;
+padding:14px 12px;
+
+color:#17100b;
+
+background:linear-gradient(
+100deg,
+#ff7b35,
+#ffc15a,
+#ff8a38
+);
+
+font-family:Inter,sans-serif;
+font-size:13px;
+font-weight:900;
+letter-spacing:.55px;
+
+cursor:pointer;
+
+box-shadow:
+0 0 0 1px rgba(255,220,170,.25) inset,
+0 0 22px rgba(255,103,44,.38);
+
+animation:
+float 2.1s ease-in-out infinite,
+buttonGlow 1.6s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(-3px)}
+}
+
+@keyframes buttonGlow{
+50%{
+box-shadow:
+0 0 0 1px rgba(255,220,170,.4) inset,
+0 0 31px rgba(255,119,45,.72);
+}
+}
+
+.cta:active{
+transform:scale(.985);
+}
+
+.micro{
+margin:8px 0 0;
+text-align:center;
+color:#a8a8af;
+font-size:9px;
+line-height:1.35;
+}
+
+.footer{
+margin-top:11px;
+padding-top:9px;
+border-top:1px solid rgba(255,255,255,.09);
+text-align:center;
+}
+
+.managed{
+font-size:9px;
+color:#c5c5ca;
+font-weight:600;
+letter-spacing:.35px;
+}
+
+.user{
+margin-top:4px;
+font-size:9px;
+color:#ffb36a;
+font-weight:700;
+letter-spacing:.35px;
+}
+
+@media(max-height:650px){
+.card{padding:14px 16px 11px}
+.sub{margin:5px 0 9px}
+.stats{gap:7px;margin-bottom:9px}
+.stat{padding:7px 10px}
+.trust{margin:2px 0 9px;padding:7px 10px}
+.cta{padding:12px}
+.footer{margin-top:8px;padding-top:7px}
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+
+<div class="topline">
+<span class="live-dot"></span>
+Cricket Intelligence • Match Insights
+</div>
+
+<h1>INDEX<br>FINAL</h1>
+
+<p class="sub">
+Toss Analysis · Match Breakdown · Game Insights
+</p>
+
+<section class="stats">
+
+<div class="stat">
+<div class="stat-head">
+<span class="label">🎯 Toss Success Rate</span>
+<span class="value">98%</span>
+</div>
+<div class="track">
+<div class="fill one"></div>
+</div>
+</div>
+
+<div class="stat">
+<div class="stat-head">
+<span class="label">🏏 Match Success Rate</span>
+<span class="value">97%</span>
+</div>
+<div class="track">
+<div class="fill two"></div>
+</div>
+</div>
+
+<div class="stat">
+<div class="stat-head">
+<span class="label">⚡ Overall Percentage</span>
+<span class="value">97.85%</span>
+</div>
+<div class="track">
+<div class="fill three"></div>
+</div>
+</div>
+
+</section>
+
+<div class="trust">
+
+<div>
+<div class="trust-label">Punter Trust Score</div>
+<div class="trust-score">4.9 / 5</div>
+</div>
+
+<div class="stars">★★★★★</div>
+
+</div>
+
+<button class="cta" type="button" onclick="joinNow()">
+⚡ GET MATCH INSIGHTS — JOIN NOW
+</button>
+
+<p class="micro">
+Join the discussion. Review every insight independently.
+<br>
+Sports outcomes are uncertain — no guaranteed results.
+</p>
+
+<footer class="footer">
+
+<div class="managed">
+Ads managed by Mahadev Growth Studio
+</div>
+
+<div class="user">
+Telegram User — @index_final
+</div>
+
+</footer>
+
+</main>
+
+</body>
+</html>
